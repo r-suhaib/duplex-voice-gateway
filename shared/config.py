@@ -19,6 +19,7 @@ class Settings(BaseSettings):
 
     APP_ENV: Literal["local", "staging", "production"] = "local"
     INFERENCE_MODE: Literal["mock", "live"] = "mock"
+    MOCK_STEP_DELAY_MS: int = Field(default=10, ge=0)
     LOG_LEVEL: Literal["DEBUG", "INFO", "WARNING", "ERROR"] = "INFO"
 
     AUDIO_SAMPLE_RATE: int = Field(default=16000, gt=0)
