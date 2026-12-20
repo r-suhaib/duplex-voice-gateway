@@ -13,6 +13,7 @@ def test_default_settings_are_cpu_first() -> None:
 
     assert settings.APP_ENV == "local"
     assert settings.INFERENCE_MODE == "mock"
+    assert settings.MOCK_STEP_DELAY_MS == 10
     assert settings.LOG_LEVEL == "INFO"
     assert settings.AUDIO_SAMPLE_RATE == 16000
     assert settings.AUDIO_CHANNELS == 1
@@ -62,6 +63,11 @@ def test_invalid_inference_mode_raises_validation_error() -> None:
 def test_non_positive_audio_limits_raise_validation_error(field: str, value: int) -> None:
     with pytest.raises(ValidationError):
         Settings(_env_file=None, **{field: value})  # type: ignore[arg-type,call-arg]
+
+
+def test_negative_mock_step_delay_raises_validation_error() -> None:
+    with pytest.raises(ValidationError):
+        Settings(_env_file=None, MOCK_STEP_DELAY_MS=-1)  # type: ignore[call-arg]
 
 
 def test_get_settings_is_cached(monkeypatch: pytest.MonkeyPatch) -> None:
