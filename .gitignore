@@ -1,1 +1,25 @@
+# Local AI planning docs
 .ai/
+
+# Environment variables & secrets
+.env
+.env.local
+
+# Virtual environments
+.venv/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Downloaded model weights
+models/
+
+# Raw audio artifacts
+*.wav
+*.pcm
+*.m4a
+*.opus
