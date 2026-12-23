@@ -1,0 +1,43 @@
+"""Public re-exports for shared wire contracts."""
+
+from shared.contracts.events import (
+    CLIENT_MESSAGE_ADAPTER,
+    SERVER_EVENT_ADAPTER,
+    BatchTranscribeResponse,
+    CitationSummary,
+    ClientMessage,
+    ControlInterruptEvent,
+    ErrorEvent,
+    LlmTokenEvent,
+    MetricsTurnSummaryEvent,
+    RagContextReadyEvent,
+    ServerEvent,
+    SessionStartMessage,
+    SessionStopMessage,
+    SttFinalEvent,
+    SttPartialEvent,
+    TtsAudioMetaEvent,
+    VadSpeechEndEvent,
+    VadSpeechStartEvent,
+)
+
+__all__ = [
+    "CLIENT_MESSAGE_ADAPTER",
+    "SERVER_EVENT_ADAPTER",
+    "BatchTranscribeResponse",
+    "CitationSummary",
+    "ClientMessage",
+    "ControlInterruptEvent",
+    "ErrorEvent",
+    "LlmTokenEvent",
+    "MetricsTurnSummaryEvent",
+    "RagContextReadyEvent",
+    "ServerEvent",
+    "SessionStartMessage",
+    "SessionStopMessage",
+    "SttFinalEvent",
+    "SttPartialEvent",
+    "TtsAudioMetaEvent",
+    "VadSpeechEndEvent",
+    "VadSpeechStartEvent",
+]
