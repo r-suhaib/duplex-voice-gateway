@@ -35,3 +35,6 @@ jobs:
 
       - name: Run unit tests
         run: uv run pytest tests/unit
+
+      - name: Run integration tests
+        run: uv run pytest tests/integration
