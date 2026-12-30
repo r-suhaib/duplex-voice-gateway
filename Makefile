@@ -34,8 +34,8 @@ down:
 	fi
 
 smoke:
-	@if [ -f scripts/smoke_test.py ]; then \
-		uv run python scripts/smoke_test.py; \
+	@if [ -f scripts/smoke_test_local.py ]; then \
+		uv run python scripts/smoke_test_local.py; \
 	else \
-		echo "scripts/smoke_test.py not found yet; smoke tests arrive in a later ticket."; \
+		echo "scripts/smoke_test_local.py not found yet; smoke tests arrive in a later ticket."; \
 	fi
