@@ -86,6 +86,8 @@ To run integration tests locally:
 uv run pytest tests/integration
 ```
 
+GitHub Actions (`.github/workflows/ci.yml`) runs these fast checks in the `quality` job first, then runs the containerized Docker Compose `smoke-test` job (`INFERENCE_MODE=mock`) with Buildx layer caching, failure diagnostics, and automatic teardown.
+
 ### 5. Stop the stack
 
 ```bash
